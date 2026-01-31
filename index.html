@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FreshCart Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="./images/cart.ico">
+</head>
+
+<body class="font-sans bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="border-b">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center gap-6">
+      <h1 class="text-2xl font-bold text-green-600">FreshCart</h1>
+
+      <div class="flex-1 hidden md:block">
+        <input
+          type="text"
+          placeholder="Search for products"
+          class="w-full border rounded-lg px-4 py-2 focus:outline-none focus:ring-1 focus:ring-green-500"
+        />
+      </div>
+
+      <button class="hidden md:flex items-center gap-2 border px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700">
+        📍 Location
+      </button>
+
+      <div class="flex gap-4 text-xl">
+        ❤️ 🛒 👤
+      </div>
+    </div>
+
+    <nav class="max-w-7xl mx-auto px-4 pb-4 flex items-center gap-6">
+      <button class="bg-green-600 text-white px-4 py-2 rounded-lg">
+        All Departments
+      </button>
+      <a href="#">Home</a>
+      <a href="#">Dropdown Menu</a>
+      <a href="#">Mega Menu</a>
+      <a href="#">Dashboard</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-green-50">
+    <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <span class="inline-block bg-yellow-400 px-4 py-1 rounded-full text-sm mb-4">
+          Opening Sale Discount 50%
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          SuperMarket For <br /> Fresh Grocery
+        </h2>
+
+        <p class="text-gray-600 mb-6">
+          Introduced a new model for online grocery shopping and convenient home delivery.
+        </p>
+
+        <button class="bg-gray-900 text-white px-6 py-3 rounded-lg">
+          Shop Now →
+        </button>
+      </div>
+
+      <img
+        src="./images/banner1.jpg"
+        class="rounded-xl"
+        alt="Grocery"
+      />
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-12 border-b">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8 text-center md:text-left">
+
+      <div>
+        <div class="text-green-600 text-3xl mb-2">⏱</div>
+        <h4 class="font-semibold mb-1">10 minute grocery now</h4>
+        <p class="text-sm text-gray-600">
+          Get your order delivered to your doorstep at the earliest.
+        </p>
+      </div>
+
+      <div>
+        <div class="text-green-600 text-3xl mb-2">🎁</div>
+        <h4 class="font-semibold mb-1">Best Prices & Offers</h4>
+        <p class="text-sm text-gray-600">
+          Cheaper prices than your local supermarket.
+        </p>
+      </div>
+
+      <div>
+        <div class="text-green-600 text-3xl mb-2">📦</div>
+        <h4 class="font-semibold mb-1">Wide Assortment</h4>
+        <p class="text-sm text-gray-600">
+          Choose from 5000+ products across categories.
+        </p>
+      </div>
+
+      <div>
+        <div class="text-green-600 text-3xl mb-2">🔄</div>
+        <h4 class="font-semibold mb-1">Easy Returns</h4>
+        <p class="text-sm text-gray-600">
+          Return at doorstep & get refund within hours.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-5 gap-8 text-sm">
+
+      <div>
+        <h5 class="font-semibold mb-3">Categories</h5>
+        <ul class="space-y-2 text-gray-600">
+          <li>Vegetables & Fruits</li>
+          <li>Breakfast & instant food</li>
+          <li>Bakery & Biscuits</li>
+          <li>Atta, rice & dal</li>
+          <li>Personal care</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-semibold mb-3">Get to know us</h5>
+        <ul class="space-y-2 text-gray-600">
+          <li>Company</li>
+          <li>About</li>
+          <li>Blog</li>
+          <li>Help Center</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-semibold mb-3">For Consumers</h5>
+        <ul class="space-y-2 text-gray-600">
+          <li>Payments</li>
+          <li>Shipping</li>
+          <li>Returns</li>
+          <li>FAQ</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-semibold mb-3">Become a Shopper</h5>
+        <ul class="space-y-2 text-gray-600">
+          <li>Shopper Opportunities</li>
+          <li>Earnings</li>
+          <li>New Retailers</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="font-semibold mb-3">Freshcart Programs</h5>
+        <ul class="space-y-2 text-gray-600">
+          <button>
+            <li><a href="#" class="px-4 py-2 text-black hover:text-green-900 transition duration-300 ">Gift Cards</a></li>
+            <li><a href="#" class="px-4 py-2 text-black hover:text-green-900 transition duration-300 ">Promos & Coupons</a></li>
+            <li><a href="#" class="px-4 py-2 text-black hover:text-green-900 transition duration-300 ">Freshcart Rewards</a></li>
+          </button>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="border-t py-6">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+
+        <div class="flex gap-4">
+          <span>Visa</span>
+          <span>MasterCard</span>
+          <span>PayPal</span>
+        </div>
+
+        <div class="flex gap-4">
+          <img src="./images/store.png" alt="App Store" class="h-40"/>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
